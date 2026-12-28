@@ -1,0 +1,1976 @@
+{
+  "source": "okul",
+  "location": "Bursa Uludağ Üniversitesi (Vejetaryen)",
+  "days": [
+    {
+      "date": "2026-12-01",
+      "meals": [
+        {
+          "type": "ogle",
+          "items": [
+            {
+              "name": "Naneli Yoğurt Çorba",
+              "tags": [
+                "corba"
+              ],
+              "allergens": [
+                1,
+                3,
+                4
+              ]
+            },
+            {
+              "name": "Piyaz",
+              "allergens": [
+                12
+              ]
+            },
+            {
+              "name": "Zeytinyağlı Taze Fasülye"
+            },
+            {
+              "name": "Salçalı Bulgur Pilavı",
+              "allergens": [
+                1
+              ]
+            },
+            {
+              "name": "Mütebbel",
+              "allergens": [
+                4,
+                14
+              ]
+            },
+            {
+              "name": "Meyve"
+            }
+          ]
+        },
+        {
+          "type": "aksam",
+          "items": [
+            {
+              "name": "Kırmızı Mercimek Çorba",
+              "tags": [
+                "corba"
+              ],
+              "allergens": [
+                1
+              ]
+            },
+            {
+              "name": "Sebzeli Nohut"
+            },
+            {
+              "name": "Zeytinyağlı Brokoli - Havuç"
+            },
+            {
+              "name": "Peynirli Puf Böreği",
+              "allergens": [
+                4,
+                3,
+                1
+              ]
+            },
+            {
+              "name": "Havuç Tarator",
+              "allergens": [
+                4,
+                11
+              ]
+            },
+            {
+              "name": "Tahinli Peynir Tatlısı",
+              "allergens": [
+                1,
+                3,
+                4,
+                14
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "meals": [
+        {
+          "type": "ogle",
+          "items": [
+            {
+              "name": "Sütlü Domates Çorba",
+              "tags": [
+                "corba"
+              ],
+              "allergens": [
+                1,
+                4
+              ]
+            },
+            {
+              "name": "Yeşil Mercimek Salatası",
+              "allergens": [
+                12
+              ]
+            },
+            {
+              "name": "Zeytinyağlı Bamya"
+            },
+            {
+              "name": "Salçalı Makarna",
+              "allergens": [
+                1
+              ]
+            },
+            {
+              "name": "Biber Borani",
+              "allergens": [
+                4
+              ]
+            },
+            {
+              "name": "Cevizli Tel Kadayıf",
+              "allergens": [
+                1,
+                11
+              ]
+            }
+          ]
+        },
+        {
+          "type": "aksam",
+          "items": [
+            {
+              "name": "Yayla Çorba",
+              "tags": [
+                "corba"
+              ],
+              "allergens": [
+                1,
+                3,
+                4
+              ]
+            },
+            {
+              "name": "Sebzeli Kuru Fasülye"
+            },
+            {
+              "name": "Zeytinyağlı Enginar Dolma"
+            },
+            {
+              "name": "Erişte",
+              "allergens": [
+                1
+              ]
+            },
+            {
+              "name": "Pembe Sultan",
+              "allergens": [
+                4,
+                12
+              ]
+            },
+            {
+              "name": "Meyve"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "meals": [
+        {
+          "type": "ogle",
+          "items": [
+            {
+              "name": "Kırmızı Mercimek Çorba",
+              "tags": [
+                "corba"
+              ],
+              "allergens": [
+                1
+              ]
+            },
+            {
+              "name": "Sebzeli Nohut"
+            },
+            {
+              "name": "Peynirli Kabak Sefası",
+              "allergens": [
+                4
+              ]
+            },
+            {
+              "name": "Arpa Şehriyeli Pirinç Pilavı",
+              "allergens": [
+                1
+              ]
+            },
+            {
+              "name": "Haydari",
+              "allergens": [
+                4
+              ]
+            },
+            {
+              "name": "Meyve"
+            }
+          ]
+        },
+        {
+          "type": "aksam",
+          "items": [
+            {
+              "name": "Tarhana Çorba",
+              "tags": [
+                "corba"
+              ],
+              "allergens": [
+                1,
+                4
+              ]
+            },
+            {
+              "name": "Kuru Börülce Salatası"
+            },
+            {
+              "name": "Zeytinyağlı Bezelye"
+            },
+            {
+              "name": "Napoliten Soslu Makarna",
+              "allergens": [
+                1
+              ]
+            },
+            {
+              "name": "Mor Rüya",
+              "allergens": [
+                4
+              ]
+            },
+            {
+              "name": "Kuru Kayısı Hoşafı",
+              "allergens": [
+                12
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "meals": [
+        {
+          "type": "ogle",
+          "items": [
+            {
+              "name": "Köylü Çorba",
+              "tags": [
+                "corba"
+              ],
+              "allergens": [
+                1,
+                3,
+                4
+              ]
+            },
+            {
+              "name": "Barbunya Pilaki"
+            },
+            {
+              "name": "Zeytinyağlı Portakallı Kereviz",
+              "allergens": [
+                9
+              ]
+            },
+            {
+              "name": "Kısır",
+              "allergens": [
+                1,
+                12
+              ]
+            },
+            {
+              "name": "Keşkül",
+              "allergens": [
+                1,
+                3,
+                4,
+                11
+              ]
+            },
+            {
+              "name": "Mevsim Salata"
+            }
+          ]
+        },
+        {
+          "type": "aksam",
+          "items": [
+            {
+              "name": "Ezogelin Çorba",
+              "tags": [
+                "corba"
+              ],
+              "allergens": [
+                1
+              ]
+            },
+            {
+              "name": "Sebzeli Yeşil Mercimek"
+            },
+            {
+              "name": "Patlıcan İmambayıldı"
+            },
+            {
+              "name": "Arpa Şehriyeli Pirinç Pilavı",
+              "allergens": [
+                1
+              ]
+            },
+            {
+              "name": "Yoğurt",
+              "allergens": [
+                4
+              ]
+            },
+            {
+              "name": "Zeytin Piyazı",
+              "allergens": [
+                12
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "meals": [
+        {
+          "type": "ogle",
+          "items": [
+            {
+              "name": "Tarhana Çorba",
+              "tags": [
+                "corba"
+              ],
+              "allergens": [
+                1,
+                4
+              ]
+            },
+            {
+              "name": "Sebzeli Kuru Fasülye"
+            },
+            {
+              "name": "Ispanak Graten",
+              "allergens": [
+                4,
+                1
+              ]
+            },
+            {
+              "name": "Kısır",
+              "allergens": [
+                1,
+                12
+              ]
+            },
+            {
+              "name": "Mevsim Salata"
+            },
+            {
+              "name": "Ayran",
+              "allergens": [
+                4
+              ]
+            }
+          ]
+        },
+        {
+          "type": "aksam",
+          "items": [
+            {
+              "name": "Kırmızı Mercimek Çorba",
+              "tags": [
+                "corba"
+              ],
+              "allergens": [
+                1
+              ]
+            },
+            {
+              "name": "Yeşil Mercimek Salatası",
+              "allergens": [
+                12
+              ]
+            },
+            {
+              "name": "Zeytinyağlı Taze Fasülye"
+            },
+            {
+              "name": "Arpa Şehriyeli Pirinç Pilavı",
+              "allergens": [
+                1
+              ]
+            },
+            {
+              "name": "Kabak Tarator",
+              "allergens": [
+                4
+              ]
+            },
+            {
+              "name": "Karışık Turşu",
+              "allergens": [
+                12
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "meals": [
+        {
+          "type": "ogle",
+          "items": [
+            {
+              "name": "Kırmızı Mercimek Çorba",
+              "tags": [
+                "corba"
+              ],
+              "allergens": [
+                1
+              ]
+            },
+            {
+              "name": "Kuru Börülce Salatası"
+            },
+            {
+              "name": "Zeytinyağlı Pırasa"
+            },
+            {
+              "name": "Tel Şehriyeli Bulgur Pilavı",
+              "allergens": [
+                1
+              ]
+            },
+            {
+              "name": "Çiğ Köfte / Marul",
+              "allergens": [
+                1
+              ]
+            },
+            {
+              "name": "Kuru Cacık",
+              "allergens": [
+                4
+              ]
+            }
+          ]
+        },
+        {
+          "type": "aksam",
+          "items": [
+            {
+              "name": "Anadolu Çorba",
+              "tags": [
+                "corba"
+              ],
+              "allergens": [
+                1,
+                3,
+                4
+              ]
+            },
+            {
+              "name": "Sebzeli Nohut"
+            },
+            {
+              "name": "Zeytinyağlı Brokoli - Havuç"
+            },
+            {
+              "name": "Arabiata Soslu Makarna",
+              "allergens": [
+                1
+              ]
+            },
+            {
+              "name": "Yoğurtlu Cevizli Kereviz Salata",
+              "allergens": [
+                4,
+                9,
+                11
+              ]
+            },
+            {
+              "name": "Mozaik Pasta",
+              "allergens": [
+                1,
+                4
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "meals": [
+        {
+          "type": "ogle",
+          "items": [
+            {
+              "name": "Vitamin Çorba",
+              "tags": [
+                "corba"
+              ],
+              "allergens": [
+                1,
+                3,
+                4,
+                9
+              ]
+            },
+            {
+              "name": "Mantar Sote",
+              "allergens": [
+                12
+              ]
+            },
+            {
+              "name": "Zerdeçallı Karnabahar - Havuç"
+            },
+            {
+              "name": "Mısırlı Pirinç Pilavı"
+            },
+            {
+              "name": "Kabak Mücver",
+              "allergens": [
+                1,
+                3
+              ]
+            },
+            {
+              "name": "Yoğurt",
+              "allergens": [
+                4
+              ]
+            }
+          ]
+        },
+        {
+          "type": "aksam",
+          "items": [
+            {
+              "name": "Ezogelin Çorba",
+              "tags": [
+                "corba"
+              ],
+              "allergens": [
+                1
+              ]
+            },
+            {
+              "name": "Sebzeli Barbunya"
+            },
+            {
+              "name": "Zeytinyağlı Kabak Bayıldı"
+            },
+            {
+              "name": "Salçalı Bulgur Pilavı",
+              "allergens": [
+                1
+              ]
+            },
+            {
+              "name": "Pembe Sultan",
+              "allergens": [
+                4,
+                12
+              ]
+            },
+            {
+              "name": "Meyve"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "meals": [
+        {
+          "type": "ogle",
+          "items": [
+            {
+              "name": "Kremalı Mantar Çorba",
+              "tags": [
+                "corba"
+              ],
+              "allergens": [
+                1,
+                4
+              ]
+            },
+            {
+              "name": "Falafel",
+              "allergens": [
+                1,
+                3,
+                4,
+                14
+              ]
+            },
+            {
+              "name": "Zeytinyağlı Bezelye"
+            },
+            {
+              "name": "Arpa Şehriyeli Pirinç Pilavı",
+              "allergens": [
+                1
+              ]
+            },
+            {
+              "name": "Havuç Tarator",
+              "allergens": [
+                4,
+                11
+              ]
+            },
+            {
+              "name": "Kalburabastı",
+              "allergens": [
+                1,
+                3,
+                4,
+                11
+              ]
+            }
+          ]
+        },
+        {
+          "type": "aksam",
+          "items": [
+            {
+              "name": "Domatesli Şehriye Çorba",
+              "tags": [
+                "corba"
+              ],
+              "allergens": [
+                1
+              ]
+            },
+            {
+              "name": "Sebzeli Kuru Fasülye"
+            },
+            {
+              "name": "Pırasa Graten",
+              "allergens": [
+                1,
+                4
+              ]
+            },
+            {
+              "name": "Peynirli Kuskus",
+              "allergens": [
+                1,
+                4
+              ]
+            },
+            {
+              "name": "Akdeniz Salata"
+            },
+            {
+              "name": "Ayran",
+              "allergens": [
+                4
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "meals": [
+        {
+          "type": "ogle",
+          "items": [
+            {
+              "name": "Ezogelin Çorba",
+              "tags": [
+                "corba"
+              ],
+              "allergens": [
+                1
+              ]
+            },
+            {
+              "name": "Sebzeli Nohut"
+            },
+            {
+              "name": "Zeytinyağlı Enginar Dolma"
+            },
+            {
+              "name": "Erişte",
+              "allergens": [
+                1
+              ]
+            },
+            {
+              "name": "Haydari",
+              "allergens": [
+                4
+              ]
+            },
+            {
+              "name": "Supangle",
+              "allergens": [
+                1,
+                4
+              ]
+            }
+          ]
+        },
+        {
+          "type": "aksam",
+          "items": [
+            {
+              "name": "Naneli Yoğurt Çorba",
+              "tags": [
+                "corba"
+              ],
+              "allergens": [
+                1,
+                3,
+                4
+              ]
+            },
+            {
+              "name": "Piyaz",
+              "allergens": [
+                12
+              ]
+            },
+            {
+              "name": "Zeytinyağlı Bamya"
+            },
+            {
+              "name": "Peynirli Su Böreği",
+              "allergens": [
+                1,
+                3,
+                4
+              ]
+            },
+            {
+              "name": "Mütebbel",
+              "allergens": [
+                4,
+                14
+              ]
+            },
+            {
+              "name": "Karışık Komposto"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "meals": [
+        {
+          "type": "ogle",
+          "items": [
+            {
+              "name": "Tarhana Çorba",
+              "tags": [
+                "corba"
+              ],
+              "allergens": [
+                1,
+                4
+              ]
+            },
+            {
+              "name": "Piyaz",
+              "allergens": [
+                12
+              ]
+            },
+            {
+              "name": "Zeytinyağlı Portakallı Kereviz",
+              "allergens": [
+                9
+              ]
+            },
+            {
+              "name": "Patlıcanlı Bulgur Pilavı",
+              "allergens": [
+                1
+              ]
+            },
+            {
+              "name": "Biber Borani",
+              "allergens": [
+                4
+              ]
+            },
+            {
+              "name": "Frambuaz Rüyası",
+              "allergens": [
+                1,
+                3,
+                4
+              ]
+            }
+          ]
+        },
+        {
+          "type": "aksam",
+          "items": [
+            {
+              "name": "Ezogelin Çorba",
+              "tags": [
+                "corba"
+              ],
+              "allergens": [
+                1
+              ]
+            },
+            {
+              "name": "Sebzeli Nohut"
+            },
+            {
+              "name": "Patlıcan İmambayıldı"
+            },
+            {
+              "name": "Sade Pirinç Pilavı"
+            },
+            {
+              "name": "Kuru Cacık",
+              "allergens": [
+                4
+              ]
+            },
+            {
+              "name": "Cevizli Tel Kadayıf",
+              "allergens": [
+                1,
+                11
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "meals": [
+        {
+          "type": "ogle",
+          "items": [
+            {
+              "name": "Kırmızı Mercimek Çorba",
+              "tags": [
+                "corba"
+              ],
+              "allergens": [
+                1
+              ]
+            },
+            {
+              "name": "Sebzeli Kuru Börülce"
+            },
+            {
+              "name": "Yoğurtlu Makarna Salatası",
+              "allergens": [
+                1,
+                4,
+                12
+              ]
+            },
+            {
+              "name": "Patates Salatası",
+              "allergens": [
+                12
+              ]
+            },
+            {
+              "name": "Ayva Tatlısı",
+              "allergens": [
+                4
+              ]
+            },
+            {
+              "name": "Zeytinyağlı Şakşuka"
+            }
+          ]
+        },
+        {
+          "type": "aksam",
+          "items": [
+            {
+              "name": "Naneli Yoğurt Çorba",
+              "tags": [
+                "corba"
+              ],
+              "allergens": [
+                1,
+                3,
+                4
+              ]
+            },
+            {
+              "name": "Yeşil Mercimek Salatası",
+              "allergens": [
+                12
+              ]
+            },
+            {
+              "name": "Zeytinyağlı Bamya"
+            },
+            {
+              "name": "Salçalı Bulgur Pilavı",
+              "allergens": [
+                1
+              ]
+            },
+            {
+              "name": "Mor Rüya",
+              "allergens": [
+                4
+              ]
+            },
+            {
+              "name": "Meyve"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "meals": [
+        {
+          "type": "ogle",
+          "items": [
+            {
+              "name": "Abant Çorba",
+              "tags": [
+                "corba"
+              ],
+              "allergens": [
+                1,
+                4
+              ]
+            },
+            {
+              "name": "Sebzeli Nohut"
+            },
+            {
+              "name": "Zeytinyağlı Brokoli - Havuç"
+            },
+            {
+              "name": "Köpoğlu",
+              "allergens": [
+                4
+              ]
+            },
+            {
+              "name": "Meyve"
+            },
+            {
+              "name": "Arpa Şehriyeli Pirinç Pilavı",
+              "allergens": [
+                1
+              ]
+            }
+          ]
+        },
+        {
+          "type": "aksam",
+          "items": [
+            {
+              "name": "Sütlü Domates Çorba",
+              "tags": [
+                "corba"
+              ],
+              "allergens": [
+                1,
+                4
+              ]
+            },
+            {
+              "name": "Sebzeli Kuru Fasülye"
+            },
+            {
+              "name": "Zerdeçallı Karnabahar - Havuç"
+            },
+            {
+              "name": "Salçalı Makarna",
+              "allergens": [
+                1
+              ]
+            },
+            {
+              "name": "Çiğ Köfte / Marul",
+              "allergens": [
+                1
+              ]
+            },
+            {
+              "name": "Ayran",
+              "allergens": [
+                4
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "meals": [
+        {
+          "type": "ogle",
+          "items": [
+            {
+              "name": "Tutmaç Çorba",
+              "tags": [
+                "corba"
+              ],
+              "allergens": [
+                1,
+                3,
+                4
+              ]
+            },
+            {
+              "name": "Sebzeli Barbunya"
+            },
+            {
+              "name": "Peynirli Kabak Sefası",
+              "allergens": [
+                4
+              ]
+            },
+            {
+              "name": "Kısır",
+              "allergens": [
+                1,
+                12
+              ]
+            },
+            {
+              "name": "Herse"
+            },
+            {
+              "name": "Yoğurt",
+              "allergens": [
+                4
+              ]
+            }
+          ]
+        },
+        {
+          "type": "aksam",
+          "items": [
+            {
+              "name": "Kırmızı Mercimek Çorba",
+              "tags": [
+                "corba"
+              ],
+              "allergens": [
+                1
+              ]
+            },
+            {
+              "name": "Nohut Tava"
+            },
+            {
+              "name": "Zeytinyağlı Kapuska"
+            },
+            {
+              "name": "Arpa Şehriyeli Pirinç Pilavı",
+              "allergens": [
+                1
+              ]
+            },
+            {
+              "name": "Haydari",
+              "allergens": [
+                4
+              ]
+            },
+            {
+              "name": "Meyve"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "meals": [
+        {
+          "type": "ogle",
+          "items": [
+            {
+              "name": "Ezogelin Çorba",
+              "tags": [
+                "corba"
+              ],
+              "allergens": [
+                1
+              ]
+            },
+            {
+              "name": "Sebzeli Kuru Fasülye"
+            },
+            {
+              "name": "Sebze Graten"
+            },
+            {
+              "name": "Arpa Şehriyeli Pirinç Pilavı",
+              "allergens": [
+                1
+              ]
+            },
+            {
+              "name": "Karışık Salata"
+            },
+            {
+              "name": "Yoğurt",
+              "allergens": [
+                4
+              ]
+            }
+          ]
+        },
+        {
+          "type": "aksam",
+          "items": [
+            {
+              "name": "Köylü Çorba",
+              "tags": [
+                "corba"
+              ],
+              "allergens": [
+                1,
+                3,
+                4
+              ]
+            },
+            {
+              "name": "Barbunya Pilaki"
+            },
+            {
+              "name": "Zeytinyağlı Enginar Dolma"
+            },
+            {
+              "name": "Yoğurtlu Kuskus Salata",
+              "allergens": [
+                1,
+                4,
+                12
+              ]
+            },
+            {
+              "name": "Pancar Salata",
+              "allergens": [
+                12
+              ]
+            },
+            {
+              "name": "Keşkül",
+              "allergens": [
+                1,
+                3,
+                4,
+                11
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "meals": [
+        {
+          "type": "ogle",
+          "items": [
+            {
+              "name": "Tutmaç Çorba",
+              "tags": [
+                "corba"
+              ],
+              "allergens": [
+                1,
+                3,
+                4
+              ]
+            },
+            {
+              "name": "Falafel",
+              "allergens": [
+                1,
+                3,
+                4,
+                14
+              ]
+            },
+            {
+              "name": "Zeytinyağlı Kapuska"
+            },
+            {
+              "name": "Tel Şehriyeli Bulgur Pilavı",
+              "allergens": [
+                1
+              ]
+            },
+            {
+              "name": "Havuç Tarator",
+              "allergens": [
+                4,
+                11
+              ]
+            },
+            {
+              "name": "Meyve"
+            }
+          ]
+        },
+        {
+          "type": "aksam",
+          "items": [
+            {
+              "name": "Tarhana Çorba",
+              "tags": [
+                "corba"
+              ],
+              "allergens": [
+                1,
+                4
+              ]
+            },
+            {
+              "name": "Sebzeli Kuru Fasülye"
+            },
+            {
+              "name": "Zeytinyağlı Kabak Bayıldı"
+            },
+            {
+              "name": "Kısır",
+              "allergens": [
+                1,
+                12
+              ]
+            },
+            {
+              "name": "Mevsim Salata"
+            },
+            {
+              "name": "Ayran",
+              "allergens": [
+                4
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "meals": [
+        {
+          "type": "ogle",
+          "items": [
+            {
+              "name": "Kremalı Mantar Çorba",
+              "tags": [
+                "corba"
+              ],
+              "allergens": [
+                1,
+                4
+              ]
+            },
+            {
+              "name": "Patlıcan İmambayıldı"
+            },
+            {
+              "name": "Sade Pirinç Pilavı"
+            },
+            {
+              "name": "Rus Salatası",
+              "allergens": [
+                4,
+                12
+              ]
+            },
+            {
+              "name": "Tahinli Peynir Tatlısı",
+              "allergens": [
+                1,
+                3,
+                4,
+                14
+              ]
+            },
+            {
+              "name": "Zeytinyağlı Taze Fasülye"
+            }
+          ]
+        },
+        {
+          "type": "aksam",
+          "items": [
+            {
+              "name": "Kırmızı Mercimek Çorba",
+              "tags": [
+                "corba"
+              ],
+              "allergens": [
+                1
+              ]
+            },
+            {
+              "name": "Kuru Börülce Salatası"
+            },
+            {
+              "name": "Zeytinyağlı Türlü"
+            },
+            {
+              "name": "Tel Şehriyeli Bulgur Pilavı",
+              "allergens": [
+                1
+              ]
+            },
+            {
+              "name": "Mercimek Köfte / Marul",
+              "allergens": [
+                1
+              ]
+            },
+            {
+              "name": "Cacık"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "meals": [
+        {
+          "type": "ogle",
+          "items": [
+            {
+              "name": "Yayla Çorba",
+              "tags": [
+                "corba"
+              ],
+              "allergens": [
+                1,
+                3,
+                4
+              ]
+            },
+            {
+              "name": "Vegan Fajita",
+              "allergens": [
+                12
+              ]
+            },
+            {
+              "name": "Zeytinyağlı Bamya"
+            },
+            {
+              "name": "Erişte",
+              "allergens": [
+                1
+              ]
+            },
+            {
+              "name": "Kabak Tarator",
+              "allergens": [
+                4
+              ]
+            },
+            {
+              "name": "Meyve"
+            }
+          ]
+        },
+        {
+          "type": "aksam",
+          "items": [
+            {
+              "name": "Vitamin Çorba",
+              "tags": [
+                "corba"
+              ],
+              "allergens": [
+                1,
+                3,
+                4,
+                9
+              ]
+            },
+            {
+              "name": "Sebzeli Yeşil Mercimek"
+            },
+            {
+              "name": "Zeytinyağlı Ispanak"
+            },
+            {
+              "name": "Mısırlı Pirinç Pilavı"
+            },
+            {
+              "name": "Muhammara",
+              "allergens": [
+                11
+              ]
+            },
+            {
+              "name": "Yoğurt",
+              "allergens": [
+                4
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "meals": [
+        {
+          "type": "ogle",
+          "items": [
+            {
+              "name": "Tarhana Çorba",
+              "tags": [
+                "corba"
+              ],
+              "allergens": [
+                1,
+                4
+              ]
+            },
+            {
+              "name": "Sebzeli Barbunya"
+            },
+            {
+              "name": "Zeytinyağlı Şakşuka"
+            },
+            {
+              "name": "Napoliten Soslu Makarna",
+              "allergens": [
+                1
+              ]
+            },
+            {
+              "name": "Ispanak Borani",
+              "allergens": [
+                4
+              ]
+            },
+            {
+              "name": "Kuru Kayısı Hoşafı",
+              "allergens": [
+                12
+              ]
+            }
+          ]
+        },
+        {
+          "type": "aksam",
+          "items": [
+            {
+              "name": "Ezogelin Çorba",
+              "tags": [
+                "corba"
+              ],
+              "allergens": [
+                1
+              ]
+            },
+            {
+              "name": "Piyaz",
+              "allergens": [
+                12
+              ]
+            },
+            {
+              "name": "Zeytinyağlı Portakallı Kereviz",
+              "allergens": [
+                9
+              ]
+            },
+            {
+              "name": "Erişte",
+              "allergens": [
+                1
+              ]
+            },
+            {
+              "name": "Koslov",
+              "allergens": [
+                4
+              ]
+            },
+            {
+              "name": "Supangle",
+              "allergens": [
+                1,
+                4
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "meals": [
+        {
+          "type": "ogle",
+          "items": [
+            {
+              "name": "Ezogelin Çorba",
+              "tags": [
+                "corba"
+              ],
+              "allergens": [
+                1
+              ]
+            },
+            {
+              "name": "Mantar Sote",
+              "allergens": [
+                12
+              ]
+            },
+            {
+              "name": "Zeytinyağlı Pırasa"
+            },
+            {
+              "name": "Salçalı Bulgur Pilavı",
+              "allergens": [
+                1
+              ]
+            },
+            {
+              "name": "Pembe Sultan",
+              "allergens": [
+                4,
+                12
+              ]
+            },
+            {
+              "name": "Meyve"
+            }
+          ]
+        },
+        {
+          "type": "aksam",
+          "items": [
+            {
+              "name": "Kırmızı Mercimek Çorba",
+              "tags": [
+                "corba"
+              ],
+              "allergens": [
+                1
+              ]
+            },
+            {
+              "name": "Kuru Börülce Salatası"
+            },
+            {
+              "name": "Zeytinyağlı Portakallı Kereviz",
+              "allergens": [
+                9
+              ]
+            },
+            {
+              "name": "Patates Salatası",
+              "allergens": [
+                12
+              ]
+            },
+            {
+              "name": "Mütebbel",
+              "allergens": [
+                4,
+                14
+              ]
+            },
+            {
+              "name": "Ayva Tatlısı",
+              "allergens": [
+                4
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "meals": [
+        {
+          "type": "ogle",
+          "items": [
+            {
+              "name": "Kırmızı Mercimek Çorba",
+              "tags": [
+                "corba"
+              ],
+              "allergens": [
+                1
+              ]
+            },
+            {
+              "name": "Sebzeli Kuru Fasülye"
+            },
+            {
+              "name": "Zerdeçallı Karnabahar - Havuç"
+            },
+            {
+              "name": "Arpa Şehriyeli Pirinç Pilavı",
+              "allergens": [
+                1
+              ]
+            },
+            {
+              "name": "Haydari",
+              "allergens": [
+                4
+              ]
+            },
+            {
+              "name": "Peynirli Roka Salata",
+              "allergens": [
+                4
+              ]
+            }
+          ]
+        },
+        {
+          "type": "aksam",
+          "items": [
+            {
+              "name": "Tarhana Çorba",
+              "tags": [
+                "corba"
+              ],
+              "allergens": [
+                1,
+                4
+              ]
+            },
+            {
+              "name": "Nohut Tava"
+            },
+            {
+              "name": "Zeytinyağlı Taze Fasülye"
+            },
+            {
+              "name": "Patlıcanlı Bulgur Pilavı",
+              "allergens": [
+                1
+              ]
+            },
+            {
+              "name": "Havuç Tarator",
+              "allergens": [
+                4,
+                11
+              ]
+            },
+            {
+              "name": "Frambuaz Rüyası",
+              "allergens": [
+                1,
+                3,
+                4
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "meals": [
+        {
+          "type": "ogle",
+          "items": [
+            {
+              "name": "Anadolu Çorba",
+              "tags": [
+                "corba"
+              ],
+              "allergens": [
+                1,
+                3,
+                4
+              ]
+            },
+            {
+              "name": "Yeşil Mercimek Salatası",
+              "allergens": [
+                12
+              ]
+            },
+            {
+              "name": "Zeytinyağlı Türlü"
+            },
+            {
+              "name": "Arabiata Soslu Makarna",
+              "allergens": [
+                1
+              ]
+            },
+            {
+              "name": "Pembe Sultan",
+              "allergens": [
+                4,
+                12
+              ]
+            },
+            {
+              "name": "Mozaik Pasta",
+              "allergens": [
+                1,
+                4
+              ]
+            }
+          ]
+        },
+        {
+          "type": "aksam",
+          "items": [
+            {
+              "name": "Abant Çorba",
+              "tags": [
+                "corba"
+              ],
+              "allergens": [
+                1,
+                4
+              ]
+            },
+            {
+              "name": "Sebzeli Barbunya"
+            },
+            {
+              "name": "Pırasa Graten",
+              "allergens": [
+                1,
+                4
+              ]
+            },
+            {
+              "name": "Sebzeli Pirinç Pilavı"
+            },
+            {
+              "name": "Ispanak Borani",
+              "allergens": [
+                4
+              ]
+            },
+            {
+              "name": "Meyve"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "meals": [
+        {
+          "type": "ogle",
+          "items": [
+            {
+              "name": "Ezogelin Çorba",
+              "tags": [
+                "corba"
+              ],
+              "allergens": [
+                1
+              ]
+            },
+            {
+              "name": "Sebzeli Kuru Fasülye"
+            },
+            {
+              "name": "Karnabahar Graten",
+              "allergens": [
+                4,
+                1
+              ]
+            },
+            {
+              "name": "Arpa Şehriyeli Pirinç Pilavı",
+              "allergens": [
+                1
+              ]
+            },
+            {
+              "name": "Mevsim Salata"
+            },
+            {
+              "name": "Yoğurt",
+              "allergens": [
+                4
+              ]
+            }
+          ]
+        },
+        {
+          "type": "aksam",
+          "items": [
+            {
+              "name": "Kremalı Mantar Çorba",
+              "tags": [
+                "corba"
+              ],
+              "allergens": [
+                1,
+                4
+              ]
+            },
+            {
+              "name": "Nohut Tava"
+            },
+            {
+              "name": "Zeytinyağlı Bezelye"
+            },
+            {
+              "name": "Bulgur Pilavı",
+              "allergens": [
+                1
+              ]
+            },
+            {
+              "name": "Biber Borani",
+              "allergens": [
+                4
+              ]
+            },
+            {
+              "name": "Kalburabastı",
+              "allergens": [
+                1,
+                3,
+                4,
+                11
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "meals": [
+        {
+          "type": "ogle",
+          "items": [
+            {
+              "name": "Naneli Yoğurt Çorba",
+              "tags": [
+                "corba"
+              ],
+              "allergens": [
+                1,
+                3,
+                4
+              ]
+            },
+            {
+              "name": "Sebzeli Nohut"
+            },
+            {
+              "name": "Zeytinyağlı Brokoli - Havuç"
+            },
+            {
+              "name": "Peynirli Su Böreği",
+              "allergens": [
+                1,
+                3,
+                4
+              ]
+            },
+            {
+              "name": "Rus Salatası",
+              "allergens": [
+                4,
+                12
+              ]
+            },
+            {
+              "name": "Karışık Komposto"
+            }
+          ]
+        },
+        {
+          "type": "aksam",
+          "items": [
+            {
+              "name": "Terbiyeli Tel Şehriye Çorba",
+              "tags": [
+                "corba"
+              ],
+              "allergens": [
+                1,
+                3,
+                4
+              ]
+            },
+            {
+              "name": "Piyaz",
+              "allergens": [
+                12
+              ]
+            },
+            {
+              "name": "Zeytinyağlı Bamya"
+            },
+            {
+              "name": "Kısır",
+              "allergens": [
+                1,
+                12
+              ]
+            },
+            {
+              "name": "Herse"
+            },
+            {
+              "name": "Yoğurt",
+              "allergens": [
+                4
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "updatedAt": "2026-12-28T07:25:10.083Z"
+}

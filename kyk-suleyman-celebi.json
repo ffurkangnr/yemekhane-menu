@@ -1,0 +1,2216 @@
+{
+  "source": "kyk",
+  "location": "Süleyman Çelebi KYK Erkek Yurdu (Bursa)",
+  "days": [
+    {
+      "date": "2026-12-01",
+      "meals": [
+        {
+          "type": "kahvalti",
+          "items": [
+            {
+              "name": "Kaşarlı Omlet",
+              "calories": 201
+            },
+            {
+              "name": "Sosis Kızartma",
+              "calories": 180
+            },
+            {
+              "name": "Dere Otlu Poğaça",
+              "calories": 237
+            },
+            {
+              "name": "Beyaz Peynir",
+              "calories": 124
+            },
+            {
+              "name": "Siyah/Yeşil Zeytin",
+              "calories": 62
+            }
+          ]
+        },
+        {
+          "type": "aksam",
+          "items": [
+            {
+              "name": "Tarhana Çorba",
+              "calories": 160,
+              "tags": [
+                "corba"
+              ],
+              "group": "corba"
+            },
+            {
+              "name": "Mısır Çorba",
+              "calories": 200,
+              "tags": [
+                "corba"
+              ],
+              "group": "corba"
+            },
+            {
+              "name": "Çıtır Tavuk + Patates Kroket",
+              "calories": 400,
+              "group": "ana"
+            },
+            {
+              "name": "Karışık Dolma",
+              "calories": 400,
+              "group": "ana"
+            },
+            {
+              "name": "Yoğurtlu Soslu Mantı",
+              "calories": 300,
+              "group": "yan"
+            },
+            {
+              "name": "Gavurdağı Salata",
+              "calories": 70,
+              "group": "ek"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "meals": [
+        {
+          "type": "kahvalti",
+          "items": [
+            {
+              "name": "Haşlanmış Yumurta",
+              "calories": 78
+            },
+            {
+              "name": "Patates Kavurması",
+              "calories": 270
+            },
+            {
+              "name": "Simit",
+              "calories": 287
+            },
+            {
+              "name": "Yöresel Peynir",
+              "calories": 130
+            },
+            {
+              "name": "Siyah/Yeşil Zeytin",
+              "calories": 62
+            }
+          ]
+        },
+        {
+          "type": "aksam",
+          "items": [
+            {
+              "name": "Düğün Çorba",
+              "calories": 200,
+              "tags": [
+                "corba"
+              ],
+              "group": "corba"
+            },
+            {
+              "name": "Ezogelin Çorba",
+              "calories": 185,
+              "tags": [
+                "corba"
+              ],
+              "group": "corba"
+            },
+            {
+              "name": "Kuru Fasulye Yemeği",
+              "calories": 300,
+              "group": "ana"
+            },
+            {
+              "name": "Ispanaklı Mantarlı Graten",
+              "calories": 350,
+              "group": "ana"
+            },
+            {
+              "name": "Pirinç Pilavı",
+              "calories": 250,
+              "group": "yan"
+            },
+            {
+              "name": "Baklava",
+              "calories": 350,
+              "group": "ek"
+            },
+            {
+              "name": "Yoğurt",
+              "calories": 75,
+              "group": "ek"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "meals": [
+        {
+          "type": "kahvalti",
+          "items": [
+            {
+              "name": "Sucuklu Omlet",
+              "calories": 210
+            },
+            {
+              "name": "Mevsim Sebzeleri Söğüş",
+              "calories": 20
+            },
+            {
+              "name": "Milföy Börek",
+              "calories": 280
+            },
+            {
+              "name": "Kaşar Peynir",
+              "calories": 141
+            },
+            {
+              "name": "Siyah/Yeşil Zeytin",
+              "calories": 62
+            }
+          ]
+        },
+        {
+          "type": "aksam",
+          "items": [
+            {
+              "name": "Yayla Çorba",
+              "calories": 200,
+              "tags": [
+                "corba"
+              ],
+              "group": "corba"
+            },
+            {
+              "name": "Mercimek Çorba",
+              "calories": 185,
+              "tags": [
+                "corba"
+              ],
+              "group": "corba"
+            },
+            {
+              "name": "Sebzeli Misket Köfte veya Piliç Izgara + Izgara Sebzeler",
+              "group": "ana"
+            },
+            {
+              "name": "Yeşil Fasulye Yemeği",
+              "calories": 150,
+              "group": "ana"
+            },
+            {
+              "name": "Şehriyeli Bulgur Pilavı",
+              "calories": 270,
+              "group": "yan"
+            },
+            {
+              "name": "Mevsim Salata",
+              "calories": 70,
+              "group": "ek"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "meals": [
+        {
+          "type": "kahvalti",
+          "items": [
+            {
+              "name": "Haşlanmış Yumurta",
+              "calories": 78
+            },
+            {
+              "name": "Patates Kızartması",
+              "calories": 468
+            },
+            {
+              "name": "Karışık Pizza",
+              "calories": 278
+            },
+            {
+              "name": "Beyaz Peynir",
+              "calories": 124
+            },
+            {
+              "name": "Siyah/Yeşil Zeytin",
+              "calories": 62
+            }
+          ]
+        },
+        {
+          "type": "aksam",
+          "items": [
+            {
+              "name": "Anadolu Çorba",
+              "calories": 195,
+              "tags": [
+                "corba"
+              ],
+              "group": "corba"
+            },
+            {
+              "name": "Rende Kaşarlı Domates Çorba",
+              "calories": 125,
+              "tags": [
+                "corba"
+              ],
+              "group": "corba"
+            },
+            {
+              "name": "Tavuk Çökertme",
+              "calories": 400,
+              "group": "ana"
+            },
+            {
+              "name": "Karnabahar Pane + Yoğurt",
+              "calories": 350,
+              "group": "ana"
+            },
+            {
+              "name": "Spagetti Napoliten",
+              "calories": 300,
+              "group": "yan"
+            },
+            {
+              "name": "Çiğ Köfte (Aysberg + limon)",
+              "calories": 180,
+              "group": "ek"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "meals": [
+        {
+          "type": "kahvalti",
+          "items": [
+            {
+              "name": "Peynirli Omlet",
+              "calories": 205
+            },
+            {
+              "name": "Karışık Kızartma",
+              "calories": 275
+            },
+            {
+              "name": "Pişi + Domates-Salatalık",
+              "calories": 300
+            },
+            {
+              "name": "Labne Peynir",
+              "calories": 40
+            },
+            {
+              "name": "Siyah/Yeşil Zeytin",
+              "calories": 62
+            }
+          ]
+        },
+        {
+          "type": "aksam",
+          "items": [
+            {
+              "name": "Çeşmi Nigar Çorba",
+              "calories": 200,
+              "tags": [
+                "corba"
+              ],
+              "group": "corba"
+            },
+            {
+              "name": "Brokoli Çorba",
+              "calories": 105,
+              "tags": [
+                "corba"
+              ],
+              "group": "corba"
+            },
+            {
+              "name": "Et Kavurma + Mısır + Pancar + rende havuç veya Piliç Kavurma + Mısır + Pancar + rende havuç",
+              "group": "ana"
+            },
+            {
+              "name": "Mevsim Türlü",
+              "calories": 200,
+              "group": "ana"
+            },
+            {
+              "name": "Bahar Pilavı",
+              "calories": 250,
+              "group": "yan"
+            },
+            {
+              "name": "Cacık",
+              "calories": 120,
+              "group": "ek"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "meals": [
+        {
+          "type": "kahvalti",
+          "items": [
+            {
+              "name": "Haşlanmış Yumurta",
+              "calories": 78
+            },
+            {
+              "name": "Sucuk Kızartma",
+              "calories": 200
+            },
+            {
+              "name": "Peynirli/Ispanaklı Börek",
+              "calories": 300
+            },
+            {
+              "name": "Kaşar Peynir",
+              "calories": 141
+            },
+            {
+              "name": "Siyah/Yeşil Zeytin",
+              "calories": 62
+            }
+          ]
+        },
+        {
+          "type": "aksam",
+          "items": [
+            {
+              "name": "Mahluta Çorba",
+              "calories": 195,
+              "tags": [
+                "corba"
+              ],
+              "group": "corba"
+            },
+            {
+              "name": "Yüksük Çorba",
+              "calories": 155,
+              "tags": [
+                "corba"
+              ],
+              "group": "corba"
+            },
+            {
+              "name": "Tavuk Fajita + Parmak Patates",
+              "calories": 300,
+              "group": "ana"
+            },
+            {
+              "name": "Bezelye Yemeği",
+              "calories": 200,
+              "group": "ana"
+            },
+            {
+              "name": "Meyane Pilavı",
+              "calories": 270,
+              "group": "yan"
+            },
+            {
+              "name": "Bisküvili Pasta",
+              "calories": 250,
+              "group": "ek"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "meals": [
+        {
+          "type": "kahvalti",
+          "items": [
+            {
+              "name": "Sade Omlet",
+              "calories": 101
+            },
+            {
+              "name": "Patates Salatası",
+              "calories": 270
+            },
+            {
+              "name": "Zeytinli/Peynirli Açma",
+              "calories": 400
+            },
+            {
+              "name": "Beyaz Peynir",
+              "calories": 124
+            },
+            {
+              "name": "Siyah/Yeşil Zeytin",
+              "calories": 62
+            }
+          ]
+        },
+        {
+          "type": "aksam",
+          "items": [
+            {
+              "name": "Tavuk Çorba",
+              "calories": 270,
+              "tags": [
+                "corba"
+              ],
+              "group": "corba"
+            },
+            {
+              "name": "Tarhana Çorba",
+              "calories": 160,
+              "tags": [
+                "corba"
+              ],
+              "group": "corba"
+            },
+            {
+              "name": "Nohut Tava",
+              "calories": 300,
+              "group": "ana"
+            },
+            {
+              "name": "Karışık Sebze Graten",
+              "calories": 350,
+              "group": "ana"
+            },
+            {
+              "name": "Şehriyeli Pirinç Pilavı",
+              "calories": 250,
+              "group": "yan"
+            },
+            {
+              "name": "Yoğurt",
+              "calories": 75,
+              "group": "ek"
+            },
+            {
+              "name": "Revani",
+              "calories": 288,
+              "group": "ek"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "meals": [
+        {
+          "type": "kahvalti",
+          "items": [
+            {
+              "name": "Haşlanmış Yumurta",
+              "calories": 78
+            },
+            {
+              "name": "Mevsim Sebzeleri Söğüş",
+              "calories": 20
+            },
+            {
+              "name": "Pankek + Bal + Tereyağ",
+              "calories": 279
+            },
+            {
+              "name": "Yöresel Peynir",
+              "calories": 130
+            },
+            {
+              "name": "Siyah/Yeşil Zeytin",
+              "calories": 62
+            }
+          ]
+        },
+        {
+          "type": "aksam",
+          "items": [
+            {
+              "name": "Ezogelin Çorba",
+              "calories": 185,
+              "tags": [
+                "corba"
+              ],
+              "group": "corba"
+            },
+            {
+              "name": "Terbiyeli Sebze Çorba",
+              "calories": 200,
+              "tags": [
+                "corba"
+              ],
+              "group": "corba"
+            },
+            {
+              "name": "Tavuk Tantuni + Lavaş + Söğüş + Turşu",
+              "calories": 400,
+              "group": "ana"
+            },
+            {
+              "name": "Fellah Köfte",
+              "calories": 250,
+              "group": "ana"
+            },
+            {
+              "name": "Sade Makarna",
+              "calories": 300,
+              "group": "yan"
+            },
+            {
+              "name": "Ayran",
+              "calories": 75,
+              "group": "ek"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "meals": [
+        {
+          "type": "kahvalti",
+          "items": [
+            {
+              "name": "Menemen",
+              "calories": 106
+            },
+            {
+              "name": "Patates Kızartması",
+              "calories": 468
+            },
+            {
+              "name": "Milföy Börek",
+              "calories": 280
+            },
+            {
+              "name": "Beyaz Peynir",
+              "calories": 124
+            },
+            {
+              "name": "Siyah/Yeşil Zeytin",
+              "calories": 62
+            }
+          ]
+        },
+        {
+          "type": "aksam",
+          "items": [
+            {
+              "name": "Yayla Çorba",
+              "calories": 200,
+              "tags": [
+                "corba"
+              ],
+              "group": "corba"
+            },
+            {
+              "name": "Rende Kaşarlı Domates Çorba",
+              "calories": 125,
+              "tags": [
+                "corba"
+              ],
+              "group": "corba"
+            },
+            {
+              "name": "Kuşbaşılı Ali Nazik veya Tavuklu Ali Nazik",
+              "group": "ana"
+            },
+            {
+              "name": "Ratatuy",
+              "calories": 200,
+              "group": "ana"
+            },
+            {
+              "name": "Bulgur Pilavı",
+              "calories": 270,
+              "group": "yan"
+            },
+            {
+              "name": "Triliçe",
+              "calories": 300,
+              "group": "ek"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "meals": [
+        {
+          "type": "kahvalti",
+          "items": [
+            {
+              "name": "Haşlanmış Yumurta",
+              "calories": 75
+            },
+            {
+              "name": "Salçalı Sosis",
+              "calories": 180
+            },
+            {
+              "name": "Sade Poğaça",
+              "calories": 263
+            },
+            {
+              "name": "Kaşar Peynir",
+              "calories": 141
+            },
+            {
+              "name": "Siyah/Yeşil Zeytin",
+              "calories": 62
+            }
+          ]
+        },
+        {
+          "type": "aksam",
+          "items": [
+            {
+              "name": "Mahluta Çorba",
+              "calories": 195,
+              "tags": [
+                "corba"
+              ],
+              "group": "corba"
+            },
+            {
+              "name": "Şehriye Çorba",
+              "calories": 125,
+              "tags": [
+                "corba"
+              ],
+              "group": "corba"
+            },
+            {
+              "name": "Izgara Balık (soğan + roka + limon ile) veya Piliç Izgara + ızgara sebzeler",
+              "group": "ana"
+            },
+            {
+              "name": "Pırasa Yemeği",
+              "calories": 150,
+              "group": "ana"
+            },
+            {
+              "name": "Spagetti Napoliten",
+              "calories": 300,
+              "group": "yan"
+            },
+            {
+              "name": "Tahin Helva",
+              "calories": 210,
+              "group": "ek"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "meals": [
+        {
+          "type": "kahvalti",
+          "items": [
+            {
+              "name": "Kaşarlı Omlet",
+              "calories": 201
+            },
+            {
+              "name": "Haşlanmış Patates + Domates-Salatalık",
+              "calories": 270
+            },
+            {
+              "name": "Simit",
+              "calories": 287
+            },
+            {
+              "name": "Beyaz Peynir",
+              "calories": 124
+            },
+            {
+              "name": "Siyah/Yeşil Zeytin",
+              "calories": 62
+            }
+          ]
+        },
+        {
+          "type": "aksam",
+          "items": [
+            {
+              "name": "Yüksük Çorba",
+              "calories": 155,
+              "tags": [
+                "corba"
+              ],
+              "group": "corba"
+            },
+            {
+              "name": "Kremalı Mantar Çorba",
+              "calories": 200,
+              "tags": [
+                "corba"
+              ],
+              "group": "corba"
+            },
+            {
+              "name": "İnegöl Köfte + fasulye piyazı veya Tavuk Kavurma + söğüş sebze",
+              "group": "ana"
+            },
+            {
+              "name": "İmambayıldı",
+              "calories": 350,
+              "group": "ana"
+            },
+            {
+              "name": "Pirinç Pilavı",
+              "calories": 250,
+              "group": "yan"
+            },
+            {
+              "name": "Ayran veya Meyve Suyu",
+              "group": "ek"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "meals": [
+        {
+          "type": "kahvalti",
+          "items": [
+            {
+              "name": "Haşlanmış Yumurta",
+              "calories": 78
+            },
+            {
+              "name": "Köz Sebzeli Kahvaltılık Sos",
+              "calories": 50
+            },
+            {
+              "name": "Kalem Börek",
+              "calories": 300
+            },
+            {
+              "name": "Krem Peynir",
+              "calories": 40
+            },
+            {
+              "name": "Siyah/Yeşil Zeytin",
+              "calories": 62
+            }
+          ]
+        },
+        {
+          "type": "aksam",
+          "items": [
+            {
+              "name": "Ezogelin Çorba",
+              "calories": 185,
+              "tags": [
+                "corba"
+              ],
+              "group": "corba"
+            },
+            {
+              "name": "Mısır Çorba",
+              "calories": 200,
+              "tags": [
+                "corba"
+              ],
+              "group": "corba"
+            },
+            {
+              "name": "Sebzeli Fırın Tavuk",
+              "calories": 300,
+              "group": "ana"
+            },
+            {
+              "name": "Lahana Sarma",
+              "calories": 400,
+              "group": "ana"
+            },
+            {
+              "name": "Yoğurtlu Makarna",
+              "calories": 300,
+              "group": "yan"
+            },
+            {
+              "name": "Mevsim Salata",
+              "calories": 70,
+              "group": "ek"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "meals": [
+        {
+          "type": "kahvalti",
+          "items": [
+            {
+              "name": "Sucuklu Omlet",
+              "calories": 210
+            },
+            {
+              "name": "Patates Kroket",
+              "calories": 185
+            },
+            {
+              "name": "Mozaik Kek",
+              "calories": 172
+            },
+            {
+              "name": "Beyaz Peynir",
+              "calories": 124
+            },
+            {
+              "name": "Siyah/Yeşil Zeytin",
+              "calories": 62
+            }
+          ]
+        },
+        {
+          "type": "aksam",
+          "items": [
+            {
+              "name": "Mercimek Çorba",
+              "calories": 185,
+              "tags": [
+                "corba"
+              ],
+              "group": "corba"
+            },
+            {
+              "name": "Köylü Çorba",
+              "calories": 185,
+              "tags": [
+                "corba"
+              ],
+              "group": "corba"
+            },
+            {
+              "name": "Et Sote + Küp Patates veya Mantarlı Tavuk Sote",
+              "group": "ana"
+            },
+            {
+              "name": "Barbunya Yemeği",
+              "calories": 335,
+              "group": "ana"
+            },
+            {
+              "name": "Meyane Pilavı",
+              "calories": 270,
+              "group": "yan"
+            },
+            {
+              "name": "Havuç Tarator",
+              "calories": 150,
+              "group": "ek"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "meals": [
+        {
+          "type": "kahvalti",
+          "items": [
+            {
+              "name": "Haşlanmış Yumurta",
+              "calories": 78
+            },
+            {
+              "name": "Mevsim Sebzeleri Söğüş",
+              "calories": 20
+            },
+            {
+              "name": "Sade Poğaça + Reçel",
+              "calories": 318
+            },
+            {
+              "name": "Kaşar Peynir",
+              "calories": 141
+            },
+            {
+              "name": "Siyah/Yeşil Zeytin",
+              "calories": 62
+            }
+          ]
+        },
+        {
+          "type": "aksam",
+          "items": [
+            {
+              "name": "Brokoli Çorba",
+              "calories": 105,
+              "tags": [
+                "corba"
+              ],
+              "group": "corba"
+            },
+            {
+              "name": "Ezogelin Çorba",
+              "calories": 185,
+              "tags": [
+                "corba"
+              ],
+              "group": "corba"
+            },
+            {
+              "name": "Tavuk Kalamar + küp patates",
+              "calories": 400,
+              "group": "ana"
+            },
+            {
+              "name": "Ispanak Graten",
+              "calories": 350,
+              "group": "ana"
+            },
+            {
+              "name": "Yoğurtlu Soslu Mantı",
+              "calories": 300,
+              "group": "yan"
+            },
+            {
+              "name": "Muz",
+              "calories": 100,
+              "group": "ek"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "meals": [
+        {
+          "type": "kahvalti",
+          "items": [
+            {
+              "name": "Sade Omlet",
+              "calories": 101
+            },
+            {
+              "name": "Patates Kızartması",
+              "calories": 468
+            },
+            {
+              "name": "Milföy Börek",
+              "calories": 280
+            },
+            {
+              "name": "Beyaz Peynir",
+              "calories": 124
+            },
+            {
+              "name": "Siyah/Yeşil Zeytin",
+              "calories": 62
+            }
+          ]
+        },
+        {
+          "type": "aksam",
+          "items": [
+            {
+              "name": "Tarhana Çorba",
+              "calories": 160,
+              "tags": [
+                "corba"
+              ],
+              "group": "corba"
+            },
+            {
+              "name": "Mahluta Çorba",
+              "calories": 195,
+              "tags": [
+                "corba"
+              ],
+              "group": "corba"
+            },
+            {
+              "name": "Mengen Musakka veya Tavuklu Güveç",
+              "group": "ana"
+            },
+            {
+              "name": "Yeşil Fasulye Yemeği",
+              "calories": 150,
+              "group": "ana"
+            },
+            {
+              "name": "Pirinç Pilavı",
+              "calories": 250,
+              "group": "yan"
+            },
+            {
+              "name": "Cacık",
+              "calories": 120,
+              "group": "ek"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "meals": [
+        {
+          "type": "kahvalti",
+          "items": [
+            {
+              "name": "Yumurtalı Ekmek",
+              "calories": 300
+            },
+            {
+              "name": "Sosis Kızartma",
+              "calories": 180
+            },
+            {
+              "name": "Simit",
+              "calories": 287
+            },
+            {
+              "name": "Yöresel Peynir",
+              "calories": 130
+            },
+            {
+              "name": "Siyah/Yeşil Zeytin",
+              "calories": 62
+            }
+          ]
+        },
+        {
+          "type": "aksam",
+          "items": [
+            {
+              "name": "Közbiber Çorba",
+              "calories": 160,
+              "tags": [
+                "corba"
+              ],
+              "group": "corba"
+            },
+            {
+              "name": "Çeşmi Nigar Çorba",
+              "calories": 200,
+              "tags": [
+                "corba"
+              ],
+              "group": "corba"
+            },
+            {
+              "name": "Tavuk Şiş + Rende Havuç + Pancar + Kornişon",
+              "calories": 400,
+              "group": "ana"
+            },
+            {
+              "name": "Karnabahar Kızartma + yoğurt",
+              "calories": 350,
+              "group": "ana"
+            },
+            {
+              "name": "Salçalı Makarna",
+              "calories": 300,
+              "group": "yan"
+            },
+            {
+              "name": "Sütlaç",
+              "calories": 300,
+              "group": "ek"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "meals": [
+        {
+          "type": "kahvalti",
+          "items": [
+            {
+              "name": "Peynirli Omlet",
+              "calories": 205
+            },
+            {
+              "name": "Patates Salatası",
+              "calories": 270
+            },
+            {
+              "name": "Karışık Pizza",
+              "calories": 278
+            },
+            {
+              "name": "Labne Peynir",
+              "calories": 40
+            },
+            {
+              "name": "Siyah/Yeşil Zeytin",
+              "calories": 62
+            }
+          ]
+        },
+        {
+          "type": "aksam",
+          "items": [
+            {
+              "name": "Yüksük Çorba",
+              "calories": 155,
+              "tags": [
+                "corba"
+              ],
+              "group": "corba"
+            },
+            {
+              "name": "Kremalı Sebze Çorba",
+              "calories": 200,
+              "tags": [
+                "corba"
+              ],
+              "group": "corba"
+            },
+            {
+              "name": "Kaşarlı Mantarlı Fırın Köfte veya Tavuk Sote",
+              "group": "ana"
+            },
+            {
+              "name": "Mevsim Türlü",
+              "calories": 200,
+              "group": "ana"
+            },
+            {
+              "name": "Domatesli Bulgur Pilavı",
+              "calories": 270,
+              "group": "yan"
+            },
+            {
+              "name": "Ayran",
+              "calories": 75,
+              "group": "ek"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "meals": [
+        {
+          "type": "kahvalti",
+          "items": [
+            {
+              "name": "Haşlanmış Yumurta",
+              "calories": 78
+            },
+            {
+              "name": "Karışık Kızartma",
+              "calories": 275
+            },
+            {
+              "name": "Dere Otlu Poğaça",
+              "calories": 237
+            },
+            {
+              "name": "Beyaz Peynir",
+              "calories": 124
+            },
+            {
+              "name": "Siyah/Yeşil Zeytin",
+              "calories": 62
+            }
+          ]
+        },
+        {
+          "type": "aksam",
+          "items": [
+            {
+              "name": "Tavuklu Arabaşı Çorba",
+              "calories": 270,
+              "tags": [
+                "corba"
+              ],
+              "group": "corba"
+            },
+            {
+              "name": "Şehriyeli Yoğurt Çorba",
+              "calories": 195,
+              "tags": [
+                "corba"
+              ],
+              "group": "corba"
+            },
+            {
+              "name": "Kuru Fasulye Yemeği",
+              "calories": 300,
+              "group": "ana"
+            },
+            {
+              "name": "Karışık Sebze Graten",
+              "calories": 350,
+              "group": "ana"
+            },
+            {
+              "name": "Pirinç Pilavı",
+              "calories": 250,
+              "group": "yan"
+            },
+            {
+              "name": "Baklava",
+              "calories": 350,
+              "group": "ek"
+            },
+            {
+              "name": "Turşu",
+              "calories": 30,
+              "group": "ek"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "meals": [
+        {
+          "type": "kahvalti",
+          "items": [
+            {
+              "name": "Sucuklu Omlet",
+              "calories": 210
+            },
+            {
+              "name": "Sütlü Biber Kavurma",
+              "calories": 65
+            },
+            {
+              "name": "Peynirli/Ispanaklı Börek",
+              "calories": 300
+            },
+            {
+              "name": "Kaşar Peynir",
+              "calories": 141
+            },
+            {
+              "name": "Siyah/Yeşil Zeytin",
+              "calories": 62
+            }
+          ]
+        },
+        {
+          "type": "aksam",
+          "items": [
+            {
+              "name": "Rende Kaşarlı Domates Çorba",
+              "calories": 125,
+              "tags": [
+                "corba"
+              ],
+              "group": "corba"
+            },
+            {
+              "name": "Mercimek Çorba",
+              "calories": 185,
+              "tags": [
+                "corba"
+              ],
+              "group": "corba"
+            },
+            {
+              "name": "Piliç Izgara + Sebze Izgara",
+              "calories": 300,
+              "group": "ana"
+            },
+            {
+              "name": "Kuru Dolma",
+              "calories": 400,
+              "group": "ana"
+            },
+            {
+              "name": "Domates Soslu Makarna",
+              "calories": 300,
+              "group": "yan"
+            },
+            {
+              "name": "Haydari",
+              "calories": 150,
+              "group": "ek"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "meals": [
+        {
+          "type": "kahvalti",
+          "items": [
+            {
+              "name": "Haşlanmış Yumurta",
+              "calories": 78
+            },
+            {
+              "name": "Patates Kavurması",
+              "calories": 170
+            },
+            {
+              "name": "Pişi + Domates-Salatalık",
+              "calories": 300
+            },
+            {
+              "name": "Beyaz Peynir",
+              "calories": 124
+            },
+            {
+              "name": "Siyah/Yeşil Zeytin",
+              "calories": 62
+            }
+          ]
+        },
+        {
+          "type": "aksam",
+          "items": [
+            {
+              "name": "Çeşmi Nigar Çorba",
+              "calories": 200,
+              "tags": [
+                "corba"
+              ],
+              "group": "corba"
+            },
+            {
+              "name": "Tarhana Çorba",
+              "calories": 160,
+              "tags": [
+                "corba"
+              ],
+              "group": "corba"
+            },
+            {
+              "name": "Et Tantuni Dürüm (Lavaş + söğüş + turşu) veya Çin Usulü Tavuk",
+              "group": "ana"
+            },
+            {
+              "name": "Kumpir (Garnitür + kısır + kornişon + zeytin + ketçap + mayonez)",
+              "calories": 320,
+              "group": "ana"
+            },
+            {
+              "name": "Çiğ Köfte (Aysberg + limon)",
+              "calories": 180,
+              "group": "yan"
+            },
+            {
+              "name": "Ayran",
+              "calories": 75,
+              "group": "ek"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "meals": [
+        {
+          "type": "kahvalti",
+          "items": [
+            {
+              "name": "Kaşarlı Omlet",
+              "calories": 201
+            },
+            {
+              "name": "Salçalı Sosis",
+              "calories": 180
+            },
+            {
+              "name": "Zeytinli/Peynirli Açma",
+              "calories": 400
+            },
+            {
+              "name": "Kaşar Peynir",
+              "calories": 141
+            },
+            {
+              "name": "Siyah/Yeşil Zeytin",
+              "calories": 62
+            }
+          ]
+        },
+        {
+          "type": "aksam",
+          "items": [
+            {
+              "name": "Közbiber Çorba",
+              "calories": 160,
+              "tags": [
+                "corba"
+              ],
+              "group": "corba"
+            },
+            {
+              "name": "Mahluta Çorba",
+              "calories": 195,
+              "tags": [
+                "corba"
+              ],
+              "group": "corba"
+            },
+            {
+              "name": "Tavuklu Sultan Kebabı veya Tepsi Kebabı",
+              "group": "ana"
+            },
+            {
+              "name": "Karışık Mücver",
+              "calories": 350,
+              "group": "ana"
+            },
+            {
+              "name": "Yoğurtlu Makarna",
+              "calories": 250,
+              "group": "yan"
+            },
+            {
+              "name": "Çikolatalı Yaş Pasta",
+              "calories": 350,
+              "group": "ek"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "meals": [
+        {
+          "type": "kahvalti",
+          "items": [
+            {
+              "name": "Haşlanmış Yumurta",
+              "calories": 78
+            },
+            {
+              "name": "Patates Kızartması",
+              "calories": 468
+            },
+            {
+              "name": "Sade Kek",
+              "calories": 172
+            },
+            {
+              "name": "Beyaz Peynir",
+              "calories": 124
+            },
+            {
+              "name": "Siyah/Yeşil Zeytin",
+              "calories": 62
+            }
+          ]
+        },
+        {
+          "type": "aksam",
+          "items": [
+            {
+              "name": "Mısır Çorba",
+              "calories": 200,
+              "tags": [
+                "corba"
+              ],
+              "group": "corba"
+            },
+            {
+              "name": "Ezogelin Çorba",
+              "calories": 185,
+              "tags": [
+                "corba"
+              ],
+              "group": "corba"
+            },
+            {
+              "name": "Hünkar Beğendi veya Sebzeli Fırın Tavuk",
+              "group": "ana"
+            },
+            {
+              "name": "Yeşil Fasulye Yemeği",
+              "calories": 150,
+              "group": "ana"
+            },
+            {
+              "name": "Şehriyeli Bulgur Pilavı",
+              "calories": 270,
+              "group": "yan"
+            },
+            {
+              "name": "Pembe Sultan",
+              "calories": 150,
+              "group": "ek"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "meals": [
+        {
+          "type": "kahvalti",
+          "items": [
+            {
+              "name": "Menemen",
+              "calories": 106
+            },
+            {
+              "name": "Cevizli Lokum",
+              "calories": 350
+            },
+            {
+              "name": "Mevsim Sebzeleri Söğüş",
+              "calories": 20
+            },
+            {
+              "name": "Krem Peynir",
+              "calories": 40
+            },
+            {
+              "name": "Siyah/Yeşil Zeytin",
+              "calories": 62
+            }
+          ]
+        },
+        {
+          "type": "aksam",
+          "items": [
+            {
+              "name": "Mercimek Çorba",
+              "calories": 185,
+              "tags": [
+                "corba"
+              ],
+              "group": "corba"
+            },
+            {
+              "name": "Şehriye Çorba",
+              "calories": 125,
+              "tags": [
+                "corba"
+              ],
+              "group": "corba"
+            },
+            {
+              "name": "Fırın Balık (haşlanmış brokoli, havuç, karnabar + limon) veya Çıtır Tavuk + elma dilim patates",
+              "group": "ana"
+            },
+            {
+              "name": "Lahana Sarma",
+              "calories": 400,
+              "group": "ana"
+            },
+            {
+              "name": "Mevsim Salata",
+              "calories": 70,
+              "group": "yan"
+            },
+            {
+              "name": "Kabak Tatlısı-Tahinli + Cevizli",
+              "calories": 250,
+              "group": "ek"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "meals": [
+        {
+          "type": "kahvalti",
+          "items": [
+            {
+              "name": "Haşlanmış Yumurta + Domates-Salatalık",
+              "calories": 100
+            },
+            {
+              "name": "Patates Kroket",
+              "calories": 185
+            },
+            {
+              "name": "Peynirli/Ispanaklı Börek",
+              "calories": 300
+            },
+            {
+              "name": "Kaşar Peynir",
+              "calories": 141
+            },
+            {
+              "name": "Siyah/Yeşil Zeytin",
+              "calories": 62
+            }
+          ]
+        },
+        {
+          "type": "aksam",
+          "items": [
+            {
+              "name": "Tutmaç Çorba",
+              "calories": 200,
+              "tags": [
+                "corba"
+              ],
+              "group": "corba"
+            },
+            {
+              "name": "Rende Kaşarlı Domates Çorba",
+              "calories": 125,
+              "tags": [
+                "corba"
+              ],
+              "group": "corba"
+            },
+            {
+              "name": "Pideli Köfte veya Pideli Tavuk Kebap",
+              "group": "ana"
+            },
+            {
+              "name": "Pırasa Yemeği",
+              "calories": 150,
+              "group": "ana"
+            },
+            {
+              "name": "Spagetti Napoliten",
+              "calories": 300,
+              "group": "yan"
+            },
+            {
+              "name": "Mandalina",
+              "calories": 100,
+              "group": "ek"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "meals": [
+        {
+          "type": "kahvalti",
+          "items": [
+            {
+              "name": "Sade Omlet",
+              "calories": 101
+            },
+            {
+              "name": "Tepsi Kumpir",
+              "calories": 300
+            },
+            {
+              "name": "Pankek + Sürülebilir Çikolata",
+              "calories": 255
+            },
+            {
+              "name": "Yöresel Peynir",
+              "calories": 130
+            },
+            {
+              "name": "Siyah/Yeşil Zeytin",
+              "calories": 62
+            }
+          ]
+        },
+        {
+          "type": "aksam",
+          "items": [
+            {
+              "name": "Düğün Çorba",
+              "calories": 200,
+              "tags": [
+                "corba"
+              ],
+              "group": "corba"
+            },
+            {
+              "name": "Terbiyeli Sebze Çorba",
+              "calories": 200,
+              "tags": [
+                "corba"
+              ],
+              "group": "corba"
+            },
+            {
+              "name": "Nohut Yemeği",
+              "calories": 300,
+              "group": "ana"
+            },
+            {
+              "name": "Ispanak Graten",
+              "calories": 350,
+              "group": "ana"
+            },
+            {
+              "name": "Pirinç Pilavı",
+              "calories": 250,
+              "group": "yan"
+            },
+            {
+              "name": "Yoğurt",
+              "calories": 75,
+              "group": "ek"
+            },
+            {
+              "name": "Tulumba Tatlısı",
+              "calories": 288,
+              "group": "ek"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-26",
+      "meals": [
+        {
+          "type": "kahvalti",
+          "items": [
+            {
+              "name": "Patatesli Yumurta",
+              "calories": 150
+            },
+            {
+              "name": "Mevsim Sebzeleri Söğüş",
+              "calories": 20
+            },
+            {
+              "name": "Sade Poğaça + Bal + Tereyağ",
+              "calories": 400
+            },
+            {
+              "name": "Beyaz Peynir",
+              "calories": 124
+            },
+            {
+              "name": "Siyah/Yeşil Zeytin",
+              "calories": 62
+            }
+          ]
+        },
+        {
+          "type": "aksam",
+          "items": [
+            {
+              "name": "Tarhana Çorba",
+              "calories": 160,
+              "tags": [
+                "corba"
+              ],
+              "group": "corba"
+            },
+            {
+              "name": "Çeşmi Nigar Çorba",
+              "calories": 200,
+              "tags": [
+                "corba"
+              ],
+              "group": "corba"
+            },
+            {
+              "name": "Tavuk Tantuni + Lavaş + Söğüş + Turşu",
+              "calories": 400,
+              "group": "ana"
+            },
+            {
+              "name": "Fellah Köfte",
+              "calories": 250,
+              "group": "ana"
+            },
+            {
+              "name": "Salçalı Makarna",
+              "calories": 300,
+              "group": "yan"
+            },
+            {
+              "name": "Ayran",
+              "calories": 75,
+              "group": "ek"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "meals": [
+        {
+          "type": "kahvalti",
+          "items": [
+            {
+              "name": "Peynirli Omlet",
+              "calories": 205
+            },
+            {
+              "name": "Patates Salatası",
+              "calories": 270
+            },
+            {
+              "name": "Milföy Börek",
+              "calories": 280
+            },
+            {
+              "name": "Kaşar Peynir",
+              "calories": 141
+            },
+            {
+              "name": "Siyah/Yeşil Zeytin",
+              "calories": 62
+            }
+          ]
+        },
+        {
+          "type": "aksam",
+          "items": [
+            {
+              "name": "Mahluta Çorba",
+              "calories": 195,
+              "tags": [
+                "corba"
+              ],
+              "group": "corba"
+            },
+            {
+              "name": "Yayla Çorba",
+              "calories": 200,
+              "tags": [
+                "corba"
+              ],
+              "group": "corba"
+            },
+            {
+              "name": "Sebzeli Et Sote veya Soya Soslu Tavuk",
+              "group": "ana"
+            },
+            {
+              "name": "Mevsim Türlü",
+              "calories": 200,
+              "group": "ana"
+            },
+            {
+              "name": "Meyane Pilavı",
+              "calories": 270,
+              "group": "yan"
+            },
+            {
+              "name": "Akdeniz Salata",
+              "calories": 70,
+              "group": "ek"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "meals": [
+        {
+          "type": "kahvalti",
+          "items": [
+            {
+              "name": "Haşlanmış Yumurta",
+              "calories": 78
+            },
+            {
+              "name": "Sosis Kızartma",
+              "calories": 180
+            },
+            {
+              "name": "Dere Otlu Poğaça",
+              "calories": 237
+            },
+            {
+              "name": "Yöresel Peynir",
+              "calories": 130
+            },
+            {
+              "name": "Siyah/Yeşil Zeytin",
+              "calories": 62
+            }
+          ]
+        },
+        {
+          "type": "aksam",
+          "items": [
+            {
+              "name": "Ezogelin Çorba",
+              "calories": 185,
+              "tags": [
+                "corba"
+              ],
+              "group": "corba"
+            },
+            {
+              "name": "Mısır Çorba",
+              "calories": 200,
+              "tags": [
+                "corba"
+              ],
+              "group": "corba"
+            },
+            {
+              "name": "Izgara Köfte + Kuru Fasulye Piyazı veya Piliç Külbastı + Kuru Fasulye Piyazı",
+              "group": "ana"
+            },
+            {
+              "name": "Bezelye Yemeği",
+              "calories": 200,
+              "group": "ana"
+            },
+            {
+              "name": "Şehriyeli Pirinç Pilavı",
+              "calories": 250,
+              "group": "yan"
+            },
+            {
+              "name": "Ayran",
+              "calories": 75,
+              "group": "ek"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "meals": [
+        {
+          "type": "kahvalti",
+          "items": [
+            {
+              "name": "Sucuklu Omlet",
+              "calories": 210
+            },
+            {
+              "name": "Patates Kavurması",
+              "calories": 279
+            },
+            {
+              "name": "Pişi + Reçel",
+              "calories": 346
+            },
+            {
+              "name": "Beyaz Peynir",
+              "calories": 124
+            },
+            {
+              "name": "Siyah/Yeşil Zeytin",
+              "calories": 62
+            }
+          ]
+        },
+        {
+          "type": "aksam",
+          "items": [
+            {
+              "name": "Tavuk Çorba",
+              "calories": 270,
+              "tags": [
+                "corba"
+              ],
+              "group": "corba"
+            },
+            {
+              "name": "Yayla Çorba",
+              "calories": 200,
+              "tags": [
+                "corba"
+              ],
+              "group": "corba"
+            },
+            {
+              "name": "Kuru Fasulye Yemeği",
+              "calories": 300,
+              "group": "ana"
+            },
+            {
+              "name": "İmambayıldı",
+              "calories": 350,
+              "group": "ana"
+            },
+            {
+              "name": "Salçalı Bulgur Pilavı",
+              "calories": 270,
+              "group": "yan"
+            },
+            {
+              "name": "Cevizli Kadayıf Tatlısı",
+              "calories": 350,
+              "group": "ek"
+            },
+            {
+              "name": "Turşu",
+              "calories": 30,
+              "group": "ek"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "meals": [
+        {
+          "type": "kahvalti",
+          "items": [
+            {
+              "name": "Haşlanmış Yumurta",
+              "calories": 78
+            },
+            {
+              "name": "Kapya ve Yeşil Biber Kızartma",
+              "calories": 100
+            },
+            {
+              "name": "Karışık Pizza",
+              "calories": 278
+            },
+            {
+              "name": "Labne Peynir",
+              "calories": 40
+            },
+            {
+              "name": "Siyah/Yeşil Zeytin",
+              "calories": 62
+            }
+          ]
+        },
+        {
+          "type": "aksam",
+          "items": [
+            {
+              "name": "Mercimek Çorba",
+              "calories": 185,
+              "tags": [
+                "corba"
+              ],
+              "group": "corba"
+            },
+            {
+              "name": "Kremalı Mantar Çorba",
+              "calories": 200,
+              "tags": [
+                "corba"
+              ],
+              "group": "corba"
+            },
+            {
+              "name": "Tavuk Çökertme",
+              "calories": 400,
+              "group": "ana"
+            },
+            {
+              "name": "Karışık Dolma + yoğurt",
+              "calories": 400,
+              "group": "ana"
+            },
+            {
+              "name": "Spagetti Napoliten",
+              "calories": 300,
+              "group": "yan"
+            },
+            {
+              "name": "Karışık Salata",
+              "calories": 70,
+              "group": "ek"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "meals": [
+        {
+          "type": "kahvalti",
+          "items": [
+            {
+              "name": "Kaşarlı Omlet",
+              "calories": 201
+            },
+            {
+              "name": "Patates Kızartması",
+              "calories": 468
+            },
+            {
+              "name": "Peynirli/Ispanaklı Börek",
+              "calories": 300
+            },
+            {
+              "name": "Beyaz Peynir",
+              "calories": 124
+            },
+            {
+              "name": "Siyah/Yeşil Zeytin",
+              "calories": 62
+            }
+          ]
+        },
+        {
+          "type": "aksam",
+          "items": [
+            {
+              "name": "Anadolu Çorba",
+              "calories": 195,
+              "tags": [
+                "corba"
+              ],
+              "group": "corba"
+            },
+            {
+              "name": "Mahluta Çorba",
+              "calories": 195,
+              "tags": [
+                "corba"
+              ],
+              "group": "corba"
+            },
+            {
+              "name": "Buğu Kebabı veya Tavuk Şiş + Sebze Söğüş",
+              "group": "ana"
+            },
+            {
+              "name": "Ratatuy",
+              "calories": 200,
+              "group": "ana"
+            },
+            {
+              "name": "Bahar Pilavı",
+              "calories": 250,
+              "group": "yan"
+            },
+            {
+              "name": "Süt Helvası",
+              "calories": 300,
+              "group": "ek"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "updatedAt": "2026-12-26T11:45:38.000Z"
+}
