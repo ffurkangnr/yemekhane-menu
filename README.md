@@ -8,4 +8,4 @@ Yemekhane uygulamasının okuduğu aylık menü dosyaları.
 | `uludag-vejetaryen.json` | Bursa Uludağ Üniversitesi, vejetaryen |
 | `kyk-suleyman-celebi.json` | Bursa'daki KYK yurtları |
 
-Resmî değildir. KYK, Gençlik ve Spor Bakanlığı veya Bursa Uludağ Üniversitesi ile bağlantısı yoktur. Menüler herkese açık kaynaklardan derlenir, değişebilir.
+Resmî değildir. KYK, Gençlik ve Spor Bakanlığı veya Bursa Uludağ Üniversitesi ile bağlantısı yoktur. Okul menüsü üniversitenin sitesinden, yurt menüsü yurdun aylık listesinden alınır; değişebilir.
